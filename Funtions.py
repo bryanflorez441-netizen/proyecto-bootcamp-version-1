@@ -35,8 +35,8 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 # Rutas por defecto
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "Data"
-RAW_FILE = DATA_DIR / "dataset_mora_colombia_100k_v3_dirty.csv"
-CLEAN_FILE = DATA_DIR / "dataset_mora_colombia_100k_v3_clean.csv"
+RAW_FILE = DATA_DIR / "dataset_mora_colombia_100k_v4_dirty.csv"
+CLEAN_FILE = DATA_DIR / "dataset_mora_colombia_100k_v4_clean.csv"
 OUTPUT_DIR = BASE_DIR / "outputs"
 FIGURES_DIR = OUTPUT_DIR / "figures"
 REPORTS_DIR = OUTPUT_DIR / "reports"

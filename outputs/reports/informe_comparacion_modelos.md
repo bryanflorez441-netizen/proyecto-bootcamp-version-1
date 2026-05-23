@@ -4,8 +4,8 @@
 
 ## Resumen
 - **Mejor AUC-ROC en prueba:** Random Forest
-- AUC Regresión logística: **0.6229**
-- AUC Random Forest: **0.6305**
+- AUC Regresión logística: **0.7219**
+- AUC Random Forest: **0.7391**
 
 Misma partición 80/20 estratificada y mismos predictores.
 
@@ -13,13 +13,13 @@ Misma partición 80/20 estratificada y mismos predictores.
 
 | Métrica | Regresión logística | Random Forest | Mejor |
 |---------|---------------------|---------------|-------|
-| AUC-ROC | 0.6229 | 0.6305 | Random Forest |
-| Gini | 0.2458 | 0.2609 | Random Forest |
-| KS | 0.1956 | 0.2124 | Random Forest |
-| Accuracy | 0.5925 | 0.7421 | Random Forest |
-| Precision | 0.2251 | 0.2968 | Random Forest |
-| Recall | 0.5883 | 0.3963 | Regresión logística |
-| F1 | 0.3256 | 0.3394 | Random Forest |
+| AUC-ROC | 0.7219 | 0.7391 | Random Forest |
+| Gini | 0.4437 | 0.4782 | Random Forest |
+| KS | 0.3291 | 0.3492 | Random Forest |
+| Accuracy | 0.6656 | 0.6745 | Random Forest |
+| Precision | 0.5501 | 0.5593 | Random Forest |
+| Recall | 0.6532 | 0.6716 | Random Forest |
+| F1 | 0.5972 | 0.6103 | Random Forest |
 
 ## Archivos
 - Logística: `C:\Users\USER\Desktop\ARCHIVOS_BOOTCAMP\Proyecto_Final\outputs\models\logistic_regression_mora.joblib`

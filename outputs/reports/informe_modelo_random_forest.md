@@ -8,27 +8,27 @@ Predecir **P(Mora=1)** — probabilidad de que el cliente esté en mora.
 - **`atraso`:** eliminada en la limpieza; no participa en EDA ni en el modelo.
 - Predictores: 17 variables (numéricas estandarizadas + categóricas codificadas one-hot).
 - Algoritmo: **Random Forest**.
-- Partición: 76000 entrenamiento / 19000 prueba (estratificada, 80/20).
+- Partición: 78392 entrenamiento / 19598 prueba (estratificada, 80/20).
 
 ## Métricas (conjunto de prueba)
 
 | Métrica | Valor |
 |---------|-------|
-| AUC-ROC | 0.6305 |
-| Gini | 0.2609 |
-| KS | 0.2124 |
-| Accuracy | 0.7421 |
-| Precision (Mora) | 0.2968 |
-| Recall (Mora) | 0.3963 |
-| F1 (Mora) | 0.3394 |
-| AUC-ROC entrenamiento | 0.8428 |
+| AUC-ROC | 0.7391 |
+| Gini | 0.4782 |
+| KS | 0.3492 |
+| Accuracy | 0.6745 |
+| Precision (Mora) | 0.5593 |
+| Recall (Mora) | 0.6716 |
+| F1 (Mora) | 0.6103 |
+| AUC-ROC entrenamiento | 0.7994 |
 
 ## Matriz de confusión (prueba)
 
 ```
                  Pred 0    Pred 1
-Real 0 (no mora)   12840      2983
-Real 1 (mora)       1918      1259
+Real 0 (no mora)    8222      3937
+Real 1 (mora)       2443      4996
 ```
 
 
@@ -36,64 +36,64 @@ Real 1 (mora)       1918      1259
 ```json
 [
   {
-    "variable": "score",
-    "importancia": 0.3294
-  },
-  {
-    "variable": "deuda_sf",
-    "importancia": 0.069
-  },
-  {
-    "variable": "ingreso",
-    "importancia": 0.0687
-  },
-  {
-    "variable": "uso_productos_financieros_pct",
-    "importancia": 0.0656
-  },
-  {
     "variable": "utilizacion_credito",
-    "importancia": 0.0654
+    "importancia": 0.2765
   },
   {
-    "variable": "dias_lab",
-    "importancia": 0.065
-  },
-  {
-    "variable": "linea_sf",
-    "importancia": 0.0637
+    "variable": "score",
+    "importancia": 0.1178
   },
   {
     "variable": "exp_sf",
-    "importancia": 0.0567
+    "importancia": 0.1089
+  },
+  {
+    "variable": "deuda_sf",
+    "importancia": 0.0732
+  },
+  {
+    "variable": "linea_sf",
+    "importancia": 0.0526
+  },
+  {
+    "variable": "clasif_sbs_D",
+    "importancia": 0.0513
+  },
+  {
+    "variable": "dias_lab",
+    "importancia": 0.0494
+  },
+  {
+    "variable": "clasif_sbs_B",
+    "importancia": 0.0441
   },
   {
     "variable": "edad",
-    "importancia": 0.0516
+    "importancia": 0.0356
   },
   {
-    "variable": "estrato",
-    "importancia": 0.0196
+    "variable": "ingreso",
+    "importancia": 0.0306
   },
   {
-    "variable": "vivienda_Arriendo",
-    "importancia": 0.0091
+    "variable": "uso_productos_financieros_pct",
+    "importancia": 0.0286
   },
   {
-    "variable": "nivel_ahorro_Bajo",
-    "importancia": 0.0087
+    "variable": "clasif_sbs_A",
+    "importancia": 0.0258
   },
   {
-    "variable": "nivel_educ_Bachiller",
-    "importancia": 0.0081
+    "variable": "clasif_sbs_C",
+    "importancia": 0.022
   },
   {
-    "variable": "ciudad_Bogotá",
-    "importancia": 0.0073
+    "variable": "nivel_ahorro_Muy bajo",
+    "importancia": 0.0086
   },
   {
-    "variable": "vivienda_Propia",
-    "importancia": 0.0069
+    "variable": "clasif_sbs_E",
+    "importancia": 0.0085
   }
 ]
 ```

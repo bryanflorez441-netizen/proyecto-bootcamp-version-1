@@ -8,27 +8,27 @@ Predecir **P(Mora=1)** — probabilidad de que el cliente esté en mora.
 - **`atraso`:** eliminada en la limpieza; no participa en EDA ni en el modelo.
 - Predictores: 17 variables (numéricas estandarizadas + categóricas codificadas one-hot).
 - Algoritmo: **Regresión logística**.
-- Partición: 76000 entrenamiento / 19000 prueba (estratificada, 80/20).
+- Partición: 78392 entrenamiento / 19598 prueba (estratificada, 80/20).
 
 ## Métricas (conjunto de prueba)
 
 | Métrica | Valor |
 |---------|-------|
-| AUC-ROC | 0.6229 |
-| Gini | 0.2458 |
-| KS | 0.1956 |
-| Accuracy | 0.5925 |
-| Precision (Mora) | 0.2251 |
-| Recall (Mora) | 0.5883 |
-| F1 (Mora) | 0.3256 |
-| AUC-ROC entrenamiento | 0.6248 |
+| AUC-ROC | 0.7219 |
+| Gini | 0.4437 |
+| KS | 0.3291 |
+| Accuracy | 0.6656 |
+| Precision (Mora) | 0.5501 |
+| Recall (Mora) | 0.6532 |
+| F1 (Mora) | 0.5972 |
+| AUC-ROC entrenamiento | 0.7199 |
 
 ## Matriz de confusión (prueba)
 
 ```
                  Pred 0    Pred 1
-Real 0 (no mora)    9388      6435
-Real 1 (mora)       1308      1869
+Real 0 (no mora)    8185      3974
+Real 1 (mora)       2580      4859
 ```
 
 
@@ -40,79 +40,79 @@ Real 1 (mora)       1308      1869
 ```json
 [
   {
-    "variable": "score",
-    "coeficiente": -0.3862,
-    "odds_ratio": 0.6796
-  },
-  {
-    "variable": "clasif_sbs_D",
-    "coeficiente": 0.3013,
-    "odds_ratio": 1.3516
-  },
-  {
-    "variable": "clasif_sbs_B",
-    "coeficiente": -0.1652,
-    "odds_ratio": 0.8477
-  },
-  {
     "variable": "clasif_sbs_A",
-    "coeficiente": -0.1505,
-    "odds_ratio": 0.8602
+    "coeficiente": -0.7946,
+    "odds_ratio": 0.4518
+  },
+  {
+    "variable": "clasif_sbs_E",
+    "coeficiente": 0.7844,
+    "odds_ratio": 2.1911
   },
   {
     "variable": "deuda_sf",
-    "coeficiente": 0.1168,
-    "odds_ratio": 1.1239
+    "coeficiente": 0.5739,
+    "odds_ratio": 1.7751
   },
   {
-    "variable": "nivel_ahorro_Bajo",
-    "coeficiente": 0.1058,
-    "odds_ratio": 1.1116
+    "variable": "linea_sf",
+    "coeficiente": -0.4387,
+    "odds_ratio": 0.6449
   },
   {
-    "variable": "zona_Rural",
-    "coeficiente": 0.0991,
-    "odds_ratio": 1.1042
+    "variable": "clasif_sbs_D",
+    "coeficiente": 0.4189,
+    "odds_ratio": 1.5203
   },
   {
-    "variable": "sector_laboral_Educación",
-    "coeficiente": 0.0797,
-    "odds_ratio": 1.0829
+    "variable": "clasif_sbs_B",
+    "coeficiente": -0.4077,
+    "odds_ratio": 0.6652
   },
   {
-    "variable": "zona_Urbana",
-    "coeficiente": -0.0634,
-    "odds_ratio": 0.9385
+    "variable": "exp_sf",
+    "coeficiente": -0.318,
+    "odds_ratio": 0.7276
   },
   {
-    "variable": "ciudad_Manizales",
-    "coeficiente": -0.0605,
-    "odds_ratio": 0.9413
+    "variable": "utilizacion_credito",
+    "coeficiente": 0.286,
+    "odds_ratio": 1.331
   },
   {
-    "variable": "ciudad_Santa Marta",
-    "coeficiente": 0.0576,
-    "odds_ratio": 1.0593
+    "variable": "score",
+    "coeficiente": -0.2313,
+    "odds_ratio": 0.7935
   },
   {
-    "variable": "sector_laboral_Independiente",
-    "coeficiente": -0.0564,
-    "odds_ratio": 0.9452
+    "variable": "nivel_ahorro_Alto",
+    "coeficiente": -0.1851,
+    "odds_ratio": 0.831
   },
   {
-    "variable": "nivel_ahorro_Medio",
-    "coeficiente": -0.0528,
-    "odds_ratio": 0.9486
+    "variable": "nivel_ahorro_Muy bajo",
+    "coeficiente": 0.1824,
+    "odds_ratio": 1.2001
+  },
+  {
+    "variable": "dias_lab",
+    "coeficiente": -0.1532,
+    "odds_ratio": 0.858
+  },
+  {
+    "variable": "ciudad_Pereira",
+    "coeficiente": -0.0816,
+    "odds_ratio": 0.9216
+  },
+  {
+    "variable": "sector_laboral_Salud",
+    "coeficiente": 0.0584,
+    "odds_ratio": 1.0601
   },
   {
     "variable": "ciudad_Cúcuta",
-    "coeficiente": 0.0507,
-    "odds_ratio": 1.052
-  },
-  {
-    "variable": "clasif_sbs_C",
-    "coeficiente": 0.0501,
-    "odds_ratio": 1.0514
+    "coeficiente": 0.0425,
+    "odds_ratio": 1.0434
   }
 ]
 ```
